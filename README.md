@@ -6,6 +6,16 @@ An end-to-end **Financial Market Predictor** and **Retrieval-Augmented Generatio
 
 AI Quant-Coder bridges the gap between financial time-series forecasts and algorithmic trading script generation — combining a statistical prediction engine with a full in-browser coding assistant that generates, explains, and structures quantitative trading bots in real-time.
 
+
+## 🧩 Use it as an AI Agent Skill
+
+The forecasting and backtesting core of AI Quant-Coder is now packaged as a reusable **agent skill** for Claude Code, Cursor, Codex CLI and other SKILL.md-compatible agents:
+
+👉 **[AI Quant Coder: ARIMA Forecasts & Paper-Trading Bots on Agensi](https://www.agensi.io/skills/ai-quant-coder-arima-forecasts-paper-trading-bots)**  
+
+It includes AIC-optimized ARIMA forecasting, a fee-aware backtester (SMA, RSI, MACD) and paper-trading bot templates. Educational use only, not financial advice.
+
+*Originally built with Misbah Ramzan for the AMD Developer Hackathon: ACT II.*
 ---
 
 ## 🖥️ Live Application Pages
