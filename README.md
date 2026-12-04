@@ -1,6 +1,6 @@
 # ⚡ AI Quant-Coder
 
-> **AMD Developer Hackathon: ACT II Submission**
+> **AMD Developer Hackathon: ACT II Submission**c
 
 An end-to-end **Financial Market Predictor** and **Retrieval-Augmented Generation (RAG) Coding Assistant** powered by open-source LLMs on AMD Developer Cloud GPUs.
 
